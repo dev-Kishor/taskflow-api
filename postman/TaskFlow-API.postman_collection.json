@@ -1,0 +1,14 @@
+{
+  "info": {
+    "name": "TaskFlow API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [{"key": "baseUrl", "value": "http://localhost:5000"}],
+  "item": [
+    {"name": "Get all tasks", "request": {"method": "GET", "url": "{{baseUrl}}/api/tasks"}},
+    {"name": "Create task", "request": {"method": "POST", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"text\":\"Learn Express\"}"}, "url": "{{baseUrl}}/api/tasks"}},
+    {"name": "Get task", "request": {"method": "GET", "url": "{{baseUrl}}/api/tasks/1"}},
+    {"name": "Update task", "request": {"method": "PUT", "header": [{"key": "Content-Type", "value": "application/json"}], "body": {"mode": "raw", "raw": "{\"text\":\"Learn Express deeply\",\"completed\":true}"}, "url": "{{baseUrl}}/api/tasks/1"}},
+    {"name": "Delete task", "request": {"method": "DELETE", "url": "{{baseUrl}}/api/tasks/1"}}
+  ]
+}
